@@ -134,6 +134,7 @@ async function main(): Promise<void> {
     assert.equal(firstBody.totalReceivedQty, 3);
     assert.equal(firstBody.orderedQty, 5);
     assert.equal(firstBody.remainingQty, 2);
+    console.log('[PO Test] Received quantity verified successfully');
 
     console.log('[PO Test] Partial receipt: 3 received, 2 remaining (PASS)');
 
